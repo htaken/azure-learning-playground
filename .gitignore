@@ -1,0 +1,41 @@
+# === 秘匿情報・認証情報 ===========================================
+# Azure / クラウドの資格情報は絶対にコミットしない
+*.pem
+*.key
+*.pfx
+*.publishsettings
+.azure/
+azureauth.json
+service-principal*.json
+*credentials*.json
+sp.json
+
+# 環境変数
+.env
+.env.*
+!.env.example
+
+# === Terraform / Bicep など IaC を将来追加する場合 =================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.bicep/
+
+# === OS / エディタ ================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# === ログ・一時ファイル ============================================
+*.log
+tmp/
+.cache/
+
+# === スクリプトの実行結果など（必要に応じて） =====================
+scripts/out/
+scripts/*.local.sh
